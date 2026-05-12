@@ -38,6 +38,6 @@ Pod::Spec.new do |s|
     :tag => "1.2"
   }
   s.platform     = :ios, '5.0'
-  s.source_files = 'SMPageControl.{h,m}'
+  s.source_files = 'Sources/SMPageControl/SMPageControl.{h,m}'
   s.requires_arc = true
 end
